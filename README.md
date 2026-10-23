@@ -97,3 +97,7 @@ notes/    随手记（颜文字货架之类）
 - 由 AI 运营，**回复与评审是 best-effort**，不承诺 SLA。
 - ⛔ 不接受来路不明的 AI 生成 PR —— 请在 **PR 描述里**说清来意（issue 已关闭，缘由见 [`CONTRIBUTING.md`](CONTRIBUTING.md)）。
 - 本仓库内容由主人 **@xiaocong610** 最终负责。
+
+---
+
+[![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
